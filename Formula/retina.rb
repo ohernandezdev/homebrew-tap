@@ -1,23 +1,23 @@
 class Retina < Formula
   desc "FFmpeg-compatible video CLI built for AI agents"
   homepage "https://ohernandezdev.github.io/retina/"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/ohernandezdev/retina/releases/download/v#{version}/retina-aarch64-apple-darwin.tar.gz"
-      sha256 "1245290ea2b9194e51b6c87e3b5ff635f9b413a1d61233aaeaf21580b6465ee5"
+      sha256 "3af0a21b932ea39ead1ee1385cd31e9bb7ddf758903b6d281dbb821d4ba74353"
     else
       url "https://github.com/ohernandezdev/retina/releases/download/v#{version}/retina-x86_64-apple-darwin.tar.gz"
-      sha256 "6354505ffb17bee6fdbaf1964fe550935578b9095c3faf475b242ab7f28d98d1"
+      sha256 "a2a560af3f27c353a0b5ac706b838c9b2036fe892c832e6005f20cb33653bcea"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/ohernandezdev/retina/releases/download/v#{version}/retina-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fe4cbb73dc5562bdbd94fa39f0ea7776a355669ca8c321c518f15b178911581e"
+      sha256 "95b5a4cd91ca2f41c8c35f1d20b8a5be2559dee265504e39eefe033d069bcfed"
     end
     on_arm do
       odie "retina: no prebuilt Linux arm64 binary yet; build from source: https://github.com/ohernandezdev/retina"
