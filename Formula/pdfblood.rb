@@ -1,26 +1,26 @@
 class Pdfblood < Formula
   desc "Read PDFs: Markdown with tables, text, words and tables"
   homepage "https://github.com/ohernandezdev/pdfblood"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sequoia
     on_arm do
-      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.2.1/pdfblood-macos-arm64.tar.gz"
-      sha256 "a04d81c6eced12dabccd1a23b9d4bb7c8c5b7a54e804be08574383055dbf1b21"
+      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.2.2/pdfblood-macos-arm64.tar.gz"
+      sha256 "210b07aeaa147c5262c6ed5247c214b2055094a7ee6782e64b7d9aec66ee5f80"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.2.1/pdfblood-linux-arm64.tar.gz"
-      sha256 "2ac257057e2bc07e4bffb5e2aa7163ece3696563cfa0d675a97b05166c70540a"
+      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.2.2/pdfblood-linux-arm64.tar.gz"
+      sha256 "0dea7f9053542db9bb384373a73d90dbb91fc254f3d871997bd427ca8e888be0"
     end
     on_intel do
-      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.2.1/pdfblood-linux-x64.tar.gz"
-      sha256 "5173c8744cbbcd2911f6efe565e54a3b95d79abbf50783e9b4e84c3628cba576"
+      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.2.2/pdfblood-linux-x64.tar.gz"
+      sha256 "4716142e0f3e79535948fba7954f30a913c88b48e863177ba6dd14564ab64251"
     end
   end
 
