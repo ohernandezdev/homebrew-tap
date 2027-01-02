@@ -1,26 +1,33 @@
 class Pdfblood < Formula
-  desc "Read, edit and make PDFs: text, tables, Markdown, forms, HTML to PDF"
+  desc "Read, edit and redact PDFs: tables, Markdown, HTML to PDF without a browser"
   homepage "https://pdfblood.com"
-  version "0.8.0"
+  version "0.8.1"
   license "MIT"
+
+  # The same program, packed as Homebrew packs its own, for macOS 15 and later. Without it Homebrew takes this
+  # formula for something to build, and asks for the newest Command Line Tools first.
+  bottle do
+    root_url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.1"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "cd5aaaf8604d79c6f7233b6e344e8d604898870644dc65e9a02bab2dd4a92cfc"
+  end
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sequoia
     on_arm do
-      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.0/pdfblood-macos-arm64.tar.gz"
-      sha256 "a231db8b9347cc7aeb3915091601df16e58511583b74cb3331e351a0102f99db"
+      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.1/pdfblood-macos-arm64.tar.gz"
+      sha256 "a9a4021337a6ca07394298d06fd9bc3b4de1a41f26055919eb43957ae580abe6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.0/pdfblood-linux-arm64.tar.gz"
-      sha256 "c809a3bb4380c03b88fdc5c54442c75e90db2968adae03ffcaa4a800f1a0eb18"
+      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.1/pdfblood-linux-arm64.tar.gz"
+      sha256 "3599a8220c98e4bd8ea4fbc1ed9468ea2eef04f53c568e1dfc6c4d76ce07b887"
     end
     on_intel do
-      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.0/pdfblood-linux-x64.tar.gz"
-      sha256 "3f9d43d6d73b732687b442bf4e17a9396991af19cd90be7f9e9a0bf7b01952fb"
+      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.1/pdfblood-linux-x64.tar.gz"
+      sha256 "75233082b28d0297c03719314446b95be41b2776461ac197a7559c6eb4c5cd03"
     end
   end
 
