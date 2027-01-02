@@ -1,33 +1,33 @@
 class Pdfblood < Formula
   desc "Read, edit and redact PDFs: tables, Markdown, HTML to PDF without a browser"
   homepage "https://pdfblood.com"
-  version "0.8.1"
+  version "0.8.2"
   license "MIT"
 
   # The same program, packed as Homebrew packs its own, for macOS 15 and later. Without it Homebrew takes this
   # formula for something to build, and asks for the newest Command Line Tools first.
   bottle do
-    root_url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.1"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "cd5aaaf8604d79c6f7233b6e344e8d604898870644dc65e9a02bab2dd4a92cfc"
+    root_url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.2"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "4090ac1042b234c29a813f850e93ba8f6ddb1b24ba5f87ae0da8585db42b85f4"
   end
 
   on_macos do
     depends_on arch: :arm64
     depends_on macos: :sequoia
     on_arm do
-      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.1/pdfblood-macos-arm64.tar.gz"
-      sha256 "a9a4021337a6ca07394298d06fd9bc3b4de1a41f26055919eb43957ae580abe6"
+      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.2/pdfblood-macos-arm64.tar.gz"
+      sha256 "3de1f8af83358e1a647ec79b6fabeee9728e5029820339c3b712a1af4821a55b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.1/pdfblood-linux-arm64.tar.gz"
-      sha256 "3599a8220c98e4bd8ea4fbc1ed9468ea2eef04f53c568e1dfc6c4d76ce07b887"
+      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.2/pdfblood-linux-arm64.tar.gz"
+      sha256 "58cee0c91cdb1ce80937f1ac2ee2191fe0554a11e52d9e8a011b423208b3ffac"
     end
     on_intel do
-      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.1/pdfblood-linux-x64.tar.gz"
-      sha256 "75233082b28d0297c03719314446b95be41b2776461ac197a7559c6eb4c5cd03"
+      url "https://github.com/ohernandezdev/pdfblood/releases/download/v0.8.2/pdfblood-linux-x64.tar.gz"
+      sha256 "e01880ffafe27244b433c3115f662f2baef024e2ae51ea75780794f5fa94a5c1"
     end
   end
 
